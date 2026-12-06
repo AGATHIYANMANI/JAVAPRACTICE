@@ -1,3 +1,4 @@
+
 import java.io.*;
 
 class alicebob2 {
@@ -28,6 +29,5 @@ class alicebob2 {
         }
         alicebob ab = new alicebob();
         System.out.println(ab.canAliceWin(nums));
-
     }
 }
