@@ -1,0 +1,34 @@
+import java.util.*;
+class boxarrange {
+    public String categorizeBox(int length, int width, int height, int mass) {
+        long volume=(long)length*width*height;
+        String result="";
+        Boolean bulky=((length>=10000 || width>=10000 || height>=10000) ||(volume>=1000000000));
+        Boolean heavy=(mass>=100);
+       if(bulky && heavy){
+    result="Both";
+}
+if(!bulky && !heavy){
+    result="Neither";
+}
+if(bulky && !heavy){
+    result="Bulky";
+}
+if(heavy && !bulky){
+    result="Heavy";
+}
+
+        
+       
+       return result;
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int length=sc.nextInt();
+        int width=sc.nextInt();
+        int height=sc.nextInt();
+        int mass=sc.nextInt();
+        boxarrange ba=new boxarrange();
+       System.out.println( ba.categorizeBox(length,width,height,mass));
+    }
+}
