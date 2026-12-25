@@ -1,4 +1,5 @@
-import java.util.*;class lengthoflastword {
+import java.util.*;
+class lengthoflastword {
     public int lengthOfLastWord(String s) {
         int count=0;
         for(int i=s.length()-1;i>=0;i--){
